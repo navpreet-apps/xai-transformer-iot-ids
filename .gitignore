@@ -1,0 +1,20 @@
+# Datasets
+*.csv
+*.pcap
+
+# Pickles
+*.pkl
+*.pickle
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual envs
+venv/
+.venv/
