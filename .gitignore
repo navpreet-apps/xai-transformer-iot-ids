@@ -11,6 +11,9 @@
 *.pth
 *.ckpt
 
+
+*.tmp
+
 # Python cache
 __pycache__/
 *.pyc

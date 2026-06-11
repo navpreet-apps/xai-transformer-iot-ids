@@ -1,0 +1,11 @@
+{
+    "total_flows": 307064,
+    "normal_flows": 292230,
+    "attack_flows": 14834,
+    "attack_categories": {
+        "DDoS": 9941,
+        "DoS": 4424,
+        "Normal": 292230,
+        "Reconnaissance": 469
+    }
+}

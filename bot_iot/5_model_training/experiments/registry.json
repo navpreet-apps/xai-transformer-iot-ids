@@ -1,0 +1,36 @@
+{
+    "6a26cf5f4782abc417addf30c36837af30343232ad839776bbe08b336598b30e": {
+        "k": 21,
+        "features": [
+            "iat",
+            "direction",
+            "pkt_len",
+            "ip_len",
+            "ip_proto",
+            "ip_ttl",
+            "ip_flags",
+            "ip_frag",
+            "src_port",
+            "dst_port",
+            "tcp_flags",
+            "udp_len",
+            "payload_len",
+            "is_http",
+            "is_dns",
+            "http_method",
+            "dns_query_type",
+            "dns_ans_count",
+            "entropy",
+            "tcp_opt_len",
+            "tcp_urg_ptr"
+        ],
+        "accuracy": 0.9723856457460435,
+        "precision": 0.7646733111849391,
+        "recall": 0.61983842010772,
+        "f1": 0.6846802181457611,
+        "roc_auc": 0.9875539833458217,
+        "best_threshold": 0.8500000000000003,
+        "model_path": "experiments/checkpoints\\feature_6a26cf5f4782abc417addf30c36837af30343232ad839776bbe08b336598b30e_best_model.pt",
+        "status": "k_search"
+    }
+}

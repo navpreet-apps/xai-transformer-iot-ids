@@ -1,0 +1,17 @@
+{
+    "total_flows": 1013302,
+    "normal_flows": 190003,
+    "attack_flows": 823299,
+    "attack_categories": {
+        "Normal": 190003,
+        "injection": 143709,
+        "backdoor": 19771,
+        "mitm": 417,
+        "ddos": 107938,
+        "dos": 4763,
+        "ransomware": 2703,
+        "scanning": 74702,
+        "xss": 243526,
+        "password": 225770
+    }
+}
